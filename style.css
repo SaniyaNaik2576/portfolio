@@ -1,0 +1,174 @@
+/* Default Dark Mode (Black, Blue, White) */
+body {
+  background-color: black;
+  font-family: cursive;
+  color: white;
+  font-size: 25px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Light Mode Class */
+body.light-mode {
+  background-color: white;
+  color: black;
+}
+
+body.light-mode header,
+body.light-mode .card,
+body.light-mode footer,
+body.light-mode #contact-form input,
+body.light-mode #contact-form textarea {
+  background-color: aliceblue;
+  color: black;
+  border-color: blue;
+}
+
+body.light-mode nav a,
+body.light-mode .card a {
+  color: blue;
+}
+
+/* Headings (h1 and h2) */
+h1, h2 {
+  color: dodgerblue;
+  font-family: Cambria, serif;
+  font-size: 50px;
+  margin: 20px 0;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode .card h3 {
+  color: blue;
+}
+
+/* Paragraphs */
+p {
+  color: white;
+  font-family: cursive;
+  font-size: 25px;
+}
+
+body.light-mode p {
+  color: black;
+}
+
+/* Lists (ol and ul) */
+ol, ul {
+  color: deepskyblue;
+  font-family: cursive;
+  font-size: 25px;
+  list-style-position: inside;
+  padding: 0;
+}
+
+body.light-mode ol,
+body.light-mode ul {
+  color: blue;
+}
+
+/* Header & Navigation Bar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: midnightblue;
+  padding: 15px;
+  border-bottom: 2px solid dodgerblue;
+}
+
+nav a {
+  color: deepskyblue;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Section Styling */
+section {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Flexbox Cards */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: midnightblue;
+  border: 2px solid dodgerblue;
+  border-radius: 8px;
+  padding: 20px;
+  width: 300px;
+}
+
+.card h3 {
+  color: dodgerblue;
+  font-family: Cambria, serif;
+  font-size: 30px;
+}
+
+.card a {
+  color: deepskyblue;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid dodgerblue;
+}
+
+/* Buttons */
+.btn, #theme-toggle {
+  background-color: dodgerblue;
+  color: white;
+  font-family: cursive;
+  font-size: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+body.light-mode .btn,
+body.light-mode #theme-toggle {
+  background-color: blue;
+  color: white;
+}
+
+/* Contact Form Layout */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+#contact-form input, 
+#contact-form textarea {
+  padding: 10px;
+  border: 1px solid dodgerblue;
+  border-radius: 5px;
+  background-color: midnightblue;
+  color: white;
+  font-family: cursive;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  background-color: midnightblue;
+  padding: 15px;
+  border-top: 2px solid dodgerblue;
+  margin-top: 30px;
+}
